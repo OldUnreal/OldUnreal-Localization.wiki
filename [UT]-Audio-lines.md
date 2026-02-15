@@ -1,5 +1,15 @@
 The following is a list of items for audio packages. Remember that the package must be created in the `Sounds/` folder with an extension matching your language, i.e. for Spanish (`.est`) the language extension should be `.uax_est`
 
+# AmbModern.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| battery3 | "Main battery power offline!" |  |
+| boisuit2 | "Biosuit's inoperable!" |  |
+| emerg2a | "Emergency containment field active!" |  |
+| main2a | "Main engines online!" |  |
+| turbo2a | "Turbo lift requires full engine power!" |  |
+| warn2a | "Warning! Containment field rupture!" |  |
+
 # Announcer.uax
 | Item | Line | Context |
 | --- | --- | --- |
@@ -108,6 +118,20 @@ The following is a list of items for audio packages. Remember that the package m
 | Byoudie | "You die too easily!" | Taunt line. |
 | Byougotpoint | "You got point!" | Misc line (usually triggered by a bot using the voicepack when they reached you with the intention of covering your ass). |
 | Bzulu | "Zulu!" |  |
+
+# DDay.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| Disabled | "Long range cannon disabled!" |  |
+| motive2 | "All right men, the D-Day troops will be arriving shortly and our task is to take out the long-range cannon guarding this beach. We'll proceed past the enemy defenses to a large cavern deep inside the cliff walls which houses the cannon and its control room. Destroy the equipment and the control room to render the cannon useless." |  |
+
+# DMatch.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| Four | "Four" |  |
+| One | "One" |  |
+| Three | "Three" |  |
+| Two | "Two" |  |
 
 # Female1Voice.uax
 | Item | Line | Context |
@@ -382,10 +406,33 @@ The following is a list of items for audio packages. Remember that the package m
 | M2yousuck | "You suck!" | Taunt line. |
 | M2zulu | "Zulu!" |  |
 
+# noxxsnd.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| conpointB | "Control point is now Blue!" |  |
+| conpointR | "Control point is now Red!" |  |
+| craneact | "Crane activated!" |  |
+| intruder | "Intruder detected in main oil conduit!" |  |
+| lift1act | "Lift 1 activated!" |  |
+| lift3act | "Lift 3 activated!" |  |
+
 # openingwave.uax
 | Item | Line | Context |
 | --- | --- | --- |
 | OpeningVO | "In 2291, in an attempt to control violence among deep-space miners, the New Earth Government legalized no-holds-barred fighting." _(a car passes on the background)_ "Liandri Mining Corporation, working with the NEG, established a series of leagues and bloody public exhibitions." _(another car passes on the background)_ "The fights' popularity grew with their brutality. Soon, Liandri discovered that the public matches were their most profitable enterprise. The professional league was formed: a cabal of the most violent and skilled warriors in known space, selected to fight in a Grand Tournament. Now it is 2341. Fifty years have passed since the founding of Deathmatch. Profits from the tournament number in the hundreds of billions. You have been selected to fight in the professional league by the Liandri Mining corp. Your strength and brutality are legendary. The time has come to prove that you are the best. To crush your enemies. To win the Tournament." | CityIntro |
+
+# Pan1.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| allhellvoice1 | "Minimum safe pressure point has been exceeded! All integrity in jeopardy!" |  |
+| deep1a | "Warning! Depressurization commencing!" |  |
+| motiveTrain | "Alright people, our goal is to stop this train. Proceed as fast as possible to the front cabin where you must knock out the main control. Good luck!" |  |
+| oceanblurb | "Good evening, people! Your mission tonight is to assault the underwater base located just below our sub. To take control of the base, you must first find and disable its four computer terminals. Good luck!" |  |
+| term1 | "Terminal 1 has been disabled!" |  |
+| term2 | "Terminal 2 has been disabled!" |  |
+| term3 | "Terminal 3 has been disabled!" |  |
+| term4 | "Terminal 4 has been disabled!" |  |
+| trainblurb | "Alright people, our goal is to take control of this train. Proceed as fast as possible to the front cabin, where you must toggle the operational switch on the main control. Good luck!" |  |
 
 # TutVoiceAS.uax
 | Item | Line | Context |
@@ -434,3 +481,72 @@ The following is a list of items for audio packages. Remember that the package m
 | CTF24 | "This concludes CTF tutorial. Let me spawn those practice bots for you. Good hunting!" |  |
 | CTF25 | "Congratulations! You've proven yourself to be a worthy CTF player. Now it's time to enter the Capture the Flag Tournament Ladder." |  |
 | CTF26 | "In Capture the Flag, you can use the Translocator. It works the same way as in Domination, but with one minor change. You are not allowed to translocate and carry the flag at the same time. If you translocate while holding the enemy flag, you will successfully translocate, but the flag will have dropped to the ground. This prevents you from translocating all the way back to your base after you've captured the enemy flag." |  |
+
+# TutVoiceDM.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| DM00 | "Welcome to Deathmatch combat training. Deathmatch is a sport in which you compete against other gun-wielding players in a fast paced free-for-all. The object is to destroy all of your enemies by any means necessary." |  |
+| DM01 | "Every time you take an enemy out you get a point, called a 'frag' in gaming lingo. You can see your frag count on the left side of the screen. At the end of the game the player with the most frags wins the match." |  |
+| DM02 | "Remember, if you accidentally blow yourself up, or fall into lava, you will lose a frag!" |  |
+| DM03 | "Let's learn some basics about moving around. A good Deathmatch player is always moving, because a moving target is harder to hit than a stationary one." |  |
+| DM04 | "The forward key moves you forward while the backward key makes you backpedal. The left key causes you to strafe left, while the right key, you guessed it, strafes right." |  |
+| DM05 | "Strafing is also extremely important in Deathmatch because it allows you to move from side to side without turning and losing sight or aim of your foe. Let's try strafing left and right now." |  |
+| DM06 | "Another important element of moving around is jumping. Jumping allows you to reach areas of the map that are too high to walk to normally and to cross dangerous pits. Try pressing the jump button and jump around the map." |  |
+| DM07 | "Excellent!" |  |
+| DM08 | "Now we're going to learn about Mouselooking. Move your mouse around and notice how your view shifts. This is how you look around and turn, known as Mouselook." |  |
+| DM09 | "Try turning around several times by moving the mouse left to right to see the lovely battle arena." |  |
+| DM10 | "Excellent. You can also look vertically to see what's occurring above and below you. In Deathmatch, your enemies will be attacking from above and below, so remember to always keep your eyes peeled." |  |
+| DM11 | "If you feel like you are looking around too quickly you can easily adjust the sensitivity of the mouse in the Options menu." |  |
+| DM12 | "Let's learn about offense. Remember, the only way to win at Deathmatch is to destroy your foes with weaponry that you collect." |  |
+| DM13 | "I'm going to open the weapons locker and allow access to some guns, let's pick them up and get ready for some target practice." |  |
+| DM14 | "Great, now we're armed. The gun you're carrying is commonly called the 'Shock Rifle'. It, like all the weapons in the Tournament, has two firing modes. Let's try shooting the gun now. Press the fire button to emit a lethal electric beam." |  |
+| DM15 | "Very good. The Shock Rifle's primary fire will instantly hit the person you shoot at. In Unreal Tournament, every weapon also has an alternate firing mode. Press the alt fire button to shoot a ball of plasma at your enemy." |  |
+| DM16 | "Great! The alt fire on the Shock Rifle is slower moving than the primary fire, but does more damage. It's up to you to decide which attack is right for the situation. Sometimes you might be carrying more than one weapon. I've just put an 'Enforcer' sidearm in your pack. Each weapon has an associated number, as you can see at the bottom of your screen. The Enforcer is weapon number 2. Press 2 and switch to the enforcer. You can switch back to the Shock Rifle by pressing its number." |  |
+| DM17 | "Good, now you know how to switch weapons in battle. Every weapon in Unreal Tournament is a projectile weapon except one, the 'Impact Hammer'. Press 1 now to switch to the Impact Hammer." |  |
+| DM18 | "The Impact Hammer is a melee, or close combat, weapon. It requires you to be standing very close to the target to do damage. The tradeoff is that a hit will almost always kill your enemy. Press and hold the primary fire button now to charge up the impact hammer." |  |
+| DM19 | "Now, run up to the Nali I just spawned. When you get close enough, the Impact Hammer will release blowing him into pieces." |  |
+| DM20 | "Look at those gibs fly! Great job!" |  |
+| DM21 | "Now we're going to take out some stationary targets. Shoot all three barrels to proceed." |  |
+| DM22 | "Nice shootin', Tex! It's about to get harder. I'm going to release a training human opponent for you to practice on. You'll have to frag him three times to complete the tutorial. Good luck!" |  |
+| DM23 | "Congratulations! You have proven yourself to be a worthy Deathmatch player. Now its time to enter the Deathmatch Tournament Ladder." |  |
+
+# TutVoiceDOM.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| DOM00 | "Welcome to Domination combat training. This tutorial will instruct you on the basic gameplay rules of Domination. Tutorials on Deathmatch, Capture the Flag, and Assault are also available." |  |
+| dom01 | "Let's start by learning about the elements Domination adds to the Heads Up Display (HUD)." |  |
+| dom02 | "Domination enhances the basic teamplay HUD by adding control point status indicators to the left side of your screen." |  |
+| dom03 | "As you can see, there are two control points in this tutorial map. We'll discuss the function of control points shortly." |  |
+| dom04 | "Each indicator shows the name of a control point and that control point's current status." |  |
+| dom05 | "Every control point in a Domination map has a unique name. These controls points are named Alpha and Gamma." |  |
+| dom06 | "The icon next to the control point name displays the status of that location. Before I explain how these icons work, let's discuss the rules of Domination." |  |
+| dom07 | "In Domination, each team is trying to control and hold the level's control points." |  |
+| dom08 | "A team is given 1 point every 5 seconds for each location they control." |  |
+| dom09 | "This is a control point. The grey X symbol indicates that no team is in control of this location. To take control of a location, touch it. Do this now." |  |
+| dom10 | "Good. Now your team now controls this location. Notice that the shape and color of the control point has changed to reflect your team symbol and color." |  |
+| dom11 | "Look at the control point status icon. Notice that the Gamma point icon has changed to indicate your team is in control. You can use these icons to quickly assess the state of a Domination game." |  |
+| dom12 | "Now find and control the Alpha point to secure your Domination on this map." |  |
+| dom13 | "Excellent, you control all of the points on this map!" |  |
+| dom14 | "In summary, each team must locate and capture certain points in a Domination map. The more locations a team controls, the faster their score increases." |  |
+| dom15 | "This device is called a 'Translocator.' You use it to transport from one location to another instantly. Hit the fire button to launch the Translocator destination module." |  |
+| dom16 | "The module is now on the floor. If you hit the alt-fire button you will be teleported to the module. Run away from the module and hit the alt-fire button." |  |
+| dom17 | "Good! Now you are back at the module. You can fire the module out, switch to a weapon, and switch back to the Translocator to activate it anytime you want to." |  |
+| DOM18 | "If you see an enemy Translocator module on the ground, you can shoot it to disrupt it. Translocating to a disrupted module causes instant death." |  |
+| DOM19 | "It's time for a test. I'm going to spawn two bots on the enemy team, and one bot to assist you. The first team to gain 20 points wins. Good luck!" |  |
+| DOM20 | "Congratulations! You proved yourself to be skilled at Domination. Now it's time to enter the Domination Tournament Ladder." |  |
+
+# VRikers.uax
+| Item | Line | Context |
+| --- | --- | --- |
+| accessDa | "Access denied!" |  |
+| accessPa | "Access permitted!" |  |
+| ambA4a | _(distorted voice)_ "A crossfire and radiation leak has been detected at C+D!" |  |
+| ambB3a | _(distorted voice)_ "All prisoners remain in your cells!" |  |
+| ambC2a | _(distorted voice)_ "Multiple security breaches detected!" |  |
+| ambD2a | "Security team to sector 5-A!" |  |
+| ffieldDa | _(distorted voice)_ "Forcefield deactivated!" |  |
+| final6a | "" | It's the Skaarj rampage that takes place shortly before 849 gets the Dispersion Pistol. |
+| prisonE4 | _(distorted voice)_ "Prisoner 470 escaping!" |  |
+| prisonE8 | "Prisoner 849 escaping!" |  |
+| prisonEa | "Prisoner 327 escaping!" |  |
+| restricted | _(distorted voice)_ "You have entered in a restricted area!" |  |
